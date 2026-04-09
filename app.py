@@ -218,8 +218,7 @@ with tab_dict:
 # --- TAB 3: EMERGENCY ---
 with tab_help:
     st.header("🚑 Specialist Locator")
-    st.write("Locate the nearest Board-Certified Dermatologist.")
-    if st.button("🔍 Find Dermatologist Near Me (Google Maps)"):
-        webbrowser.open_new_tab("http://googleusercontent.com/maps.google.com/search?q=dermatologist+near+me")
+    st.write("Locate the nearest Board-Certified Dermatologist.")     
+    st.markdown("[🔍 Find Dermatologist Near Me](https://www.google.com/maps/search/dermatologist+near+me)")
 
 
